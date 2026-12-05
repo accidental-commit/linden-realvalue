@@ -1,0 +1,13 @@
+{
+  "rate": 243.88,
+  "rates": {
+    "USD": 1,
+    "EUR": 0.923803,
+    "GBP": 0.770747,
+    "CAD": 1.422945,
+    "AUD": 1.518887,
+    "JPY": 160.730138
+  },
+  "last_updated": "2026-12-05T11:47:12.052Z",
+  "source": "LindeX 1-hour volume-weighted average"
+}
